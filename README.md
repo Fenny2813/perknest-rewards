@@ -74,6 +74,18 @@ PHP extensions: `pdo_mysql`, `mbstring`, `fileinfo`. WAMP/Apache or another PHP-
 - Admin authentication uses a password hash configured locally.
 - Keep all admin credentials private and never commit passwords or private hashes to the public repository.
 
+## Faculty Demo Access
+
+The following credentials are provided for the classroom demonstration only.
+
+**Admin Login URL:** `http://localhost/perknest-rewards/admin/login.php`
+
+**Demo Password:** `PerkNest@2026`
+
+**Setup:** Start WAMP (Apache and MySQL), import the database, and open the project locally before accessing the admin panel.
+
+**Note:** This is a local classroom demo credential. It is not intended for public production use.
+
 ## Deployment
 
 No public deployed link is provided because this project has not been deployed. Use HTTPS, configure real secrets as environment variables, secure the admin account, and review privacy/data-retention requirements before collecting real customer data.
