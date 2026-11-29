@@ -1,0 +1,28 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# User uploads
+/uploads/*
+!/uploads/.htaccess
+!/uploads/index.html
+
+# Logs and temporary files
+*.log
+/tmp/
+/temp/
+
+# IDE files
+.vscode/
+.idea/
+/config/config.local.php
