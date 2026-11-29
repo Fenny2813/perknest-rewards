@@ -51,11 +51,12 @@ PHP extensions: `pdo_mysql`, `mbstring`, `fileinfo`. WAMP/Apache or another PHP-
 
 ## Important URLs
 
-- Customer home: `/perknest-rewards/`
-- Customer registration: `/perknest-rewards/register.php`
-- Customer login: `/perknest-rewards/login.php`
-- Factory owner login: `/perknest-rewards/admin/login.php`
-
+| Page | Link |
+|---|---|
+| Customer Home | [Open Customer Home](http://localhost/perknest-rewards/) |
+| Customer Registration | [Register](http://localhost/perknest-rewards/register.php) |
+| Customer Login | [Login](http://localhost/perknest-rewards/login.php) |
+| Factory Owner Login | [Admin Login](http://localhost/perknest-rewards/admin/login.php) |
 ## Demo workflow
 
 1. Sign in as the factory owner.
